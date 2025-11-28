@@ -9,7 +9,7 @@ interface SpoilerProps {
   variant?: 'story' | 'example' | 'note'
 }
 
-export function Spoiler({ title, children, variant = 'example' }: SpoilerProps) {
+export default function Spoiler({ title, children, variant = 'example' }: SpoilerProps) {
   const [isOpen, setIsOpen] = useState(false)
 
   const variantStyles = {
