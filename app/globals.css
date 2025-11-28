@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: #e5e5e5;
+  --background: #0a1628;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+/* Prose styling for essay content */
+.prose {
+  @apply text-gray-200 max-w-none;
+}
+
+.prose h1 {
+  @apply text-3xl font-bold text-white mt-8 mb-4;
+}
+
+.prose h2 {
+  @apply text-2xl font-semibold text-amber-400 mt-6 mb-3;
+}
+
+.prose h3 {
+  @apply text-xl font-medium text-amber-500 mt-4 mb-2;
+}
+
+.prose p {
+  @apply my-4 leading-relaxed;
+}
+
+.prose ul, .prose ol {
+  @apply my-4 pl-6;
+}
+
+.prose li {
+  @apply my-2;
+}
+
+.prose blockquote {
+  @apply border-l-4 border-amber-400 pl-4 italic my-4 text-gray-300;
+}
+
+.prose code {
+  @apply bg-gray-800 px-1 py-0.5 rounded text-amber-400;
+}
+
+.prose pre {
+  @apply bg-gray-900 p-4 rounded-lg overflow-x-auto my-4;
+}
+
+.prose a {
+  @apply text-blue-400 hover:text-amber-400 underline;
+}
+
+/* Prose-invert for dark mode */
+.prose-invert {
+  @apply text-gray-200;
+}
+
+.prose-invert strong {
+  @apply text-white;
+}
+
+/* Prose size variants */
+.prose-sm {
+  @apply text-sm;
+}
+
+.prose-sm p {
+  @apply my-2;
+}
+
+.prose-lg {
+  @apply text-lg;
+}
+
+.prose-lg p {
+  @apply my-5 leading-relaxed;
+}
+
+/* Convergence status indicators */
+.convergence-stable {
+  @apply bg-green-900/30 border border-green-500 rounded px-2 py-1;
+}
+
+.convergence-active {
+  @apply bg-yellow-900/30 border border-yellow-500 rounded px-2 py-1;
+}
+
+.convergence-divergent {
+  @apply bg-red-900/30 border border-red-500 rounded px-2 py-1;
+}
